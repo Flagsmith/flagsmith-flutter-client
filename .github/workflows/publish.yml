@@ -4,6 +4,9 @@ on:
     tags:
       - "*"
 
+permissions:
+  contents: read
+
 env:
   FLUTTER_VERSION: '3.x'
 
