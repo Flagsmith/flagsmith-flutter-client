@@ -1,5 +1,20 @@
 # Changelog
 
+## [6.4.1](https://github.com/Flagsmith/flagsmith-flutter-client/compare/v6.4.0...v6.4.1) (2026-12-05)
+
+
+### CI
+
+* Add explicit read-only GITHUB_TOKEN permissions to workflows ([#122](https://github.com/Flagsmith/flagsmith-flutter-client/issues/122)) ([dfacdc2](https://github.com/Flagsmith/flagsmith-flutter-client/commit/dfacdc2a96dce11738c6e3af92d83a3e7d7aa6a4))
+* Publish from a protected environment and pin actions ([#123](https://github.com/Flagsmith/flagsmith-flutter-client/issues/123)) ([390a8d8](https://github.com/Flagsmith/flagsmith-flutter-client/commit/390a8d81f0686e59c403c55e9b93d68b97d445a9))
+* Update sdk-spec to v0.10.1 ([#124](https://github.com/Flagsmith/flagsmith-flutter-client/issues/124)) ([b666cbb](https://github.com/Flagsmith/flagsmith-flutter-client/commit/b666cbb552c74a7c56cadc5050a826de49892a65))
+
+
+### Other
+
+* remove release-please workflow ([#117](https://github.com/Flagsmith/flagsmith-flutter-client/issues/117)) ([06c71c8](https://github.com/Flagsmith/flagsmith-flutter-client/commit/06c71c86ce809ac9127fc373e152e89cb3828972))
+* Use the shared Renovate preset ([#119](https://github.com/Flagsmith/flagsmith-flutter-client/issues/119)) ([0b6caf3](https://github.com/Flagsmith/flagsmith-flutter-client/commit/0b6caf3ad2d03c9166e8424495a2f9dc7e6c9929))
+
 ## [6.4.0](https://github.com/Flagsmith/flagsmith-flutter-client/compare/v6.3.0...v6.4.0) (2026-11-20)
 
 
